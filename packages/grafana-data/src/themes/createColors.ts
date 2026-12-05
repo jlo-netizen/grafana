@@ -205,8 +205,8 @@ class DarkColors implements ThemeColorsBase<Partial<ThemeRichColor>> {
   };
 
   gradients = {
-    brandHorizontal: 'linear-gradient(270deg, #F55F3E 0%, #FF8833 100%)',
-    brandVertical: 'linear-gradient(0.01deg, #F55F3E 0.01%, #FF8833 99.99%)',
+       brandHorizontal: 'linear-gradient(90deg, #FFD84D 0%, #FF9A1F 18%, #FF5A1F 50%, #FF9A1F 82%, #FFD84D 100%)',
+    brandVertical: 'linear-gradient(0deg, #FFD84D 0%, #FF9A1F 18%, #FF5A1F 50%, #FF9A1F 82%, #FFD84D 100%)',
     ai: `linear-gradient(90deg, ${refreshPalette.violet400}, ${refreshPalette.orange400})`,
   };
 
@@ -300,8 +300,8 @@ class LightColors implements ThemeColorsBase<Partial<ThemeRichColor>> {
   };
 
   gradients = {
-    brandHorizontal: 'linear-gradient(90deg, #FF8833 0%, #F53E4C 100%)',
-    brandVertical: 'linear-gradient(0.01deg, #F53E4C -31.2%, #FF8833 113.07%)',
+        brandHorizontal: 'linear-gradient(90deg, #FFC629 0%, #FF8A00 18%, #F0430F 50%, #FF8A00 82%, #FFC629 100%)',
+    brandVertical: 'linear-gradient(0deg, #FFC629 0%, #FF8A00 18%, #F0430F 50%, #FF8A00 82%, #FFC629 100%)',
     ai: `linear-gradient(90deg, ${refreshPalette.violet300}, ${refreshPalette.orange400})`,
   };
 
